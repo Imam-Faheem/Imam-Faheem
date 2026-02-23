@@ -1,96 +1,156 @@
-# Imam Faheem
+<div align="center">
 
-**Senior Software Engineer & Architect**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=003366&height=120&section=header" width="100%"/>
 
-📞 +92-331-287-8148  
-📧 [imamfaheem768@gmail.com](mailto:imamfaheem768@gmail.com)  
-💼 [linkedin.com/in/imamfaheem](https://linkedin.com/in/imamfaheem)  
-💻 [github.com/Imam-Faheem](https://github.com/Imam-Faheem)
+<h1>Imam Faheem</h1>
+<h3>Senior Software Engineer & Product Builder</h3>
 
----
+<p>
+  <a href="mailto:imamfaheem768@gmail.com">
+    <img src="https://img.shields.io/badge/Email-003366?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://linkedin.com/in/imamfaheem">
+    <img src="https://img.shields.io/badge/LinkedIn-003366?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
 
-## Professional Summary
+<br/>
 
-Senior Software Engineer & Architect with **3+ years** delivering enterprise solutions. Expert in **microservices architecture, technical leadership, and product ownership** across SaaS, Voice AI, and multi-tenant platforms. Proven success leading teams, establishing standards, and architecting scalable systems serving thousands of users.
+> *"Everything the light touches is our kingdom."*
+> — and I intend to build every part of it.
 
----
+<br/>
 
-## Professional Experience
-
-### Senior Software Engineer & Architect
-**Skyware IT Solutions** • Peshawar, Pakistan (On-site)  
-*October 2025 - Present*
-
-Architecting SaaS platforms, Voice AI systems, Smart PMS, and Multi-Tenant Microservices. Leading development teams, establishing coding standards, and designing scalable distributed systems. Collaborating with stakeholders to deliver strategic technical solutions.
-
-### Lead Software Engineer
-**Algorithm (SaaS Startup)** • Peshawar, Pakistan (On-site)  
-*September 2025 - October 2025*
-
-Partnered with CTO on architectural strategy and technical decisions. Led teams through mentorship and code reviews. Managed project workflows and developed complex features.
-
-### Software Engineer II
-**Algorithm (SaaS Startup)** • Peshawar, Pakistan (On-site)  
-*November 2024 - September 2025*
-
-Engineered SaaS products from concept to production, notably Maktab serving 1,000+ students. Designed database architecture and built responsive interfaces. Contributed to multiple high-growth products.
-
-### Full Stack Developer
-**Freelance** • Remote  
-*July 2023 - November 2024*
-
-Delivered 3 production applications: e-commerce platform and jobs portal. Managed end-to-end development independently. Achieved 100% client retention.
+</div>
 
 ---
 
-## Key Projects
+## 👋 About Me
 
-### Smart PMS (Property Management System)
-**Tech Stack:** React, Next.js, Node.js, PostgreSQL, Voice AI  
-**Status:** Production & Development
+I develop software that solves real problems, shaped by startup environments where you either learn fast or fall behind.
 
-- Leading end-to-end development for 100+ properties in Germany with integrated Voice AI
-- Architecting multi-tenant platform with microservices and real-time analytics
+Over 3 years I've progressed to architecting systems that handle high-volume operations daily. At **Algorithm**, I was a core team member and eventual team lead for **Maktab** — a school management platform now serving 10+ schools and processing **100M PKR annually**.
 
-### School Management System (Maktab)
-**Tech Stack:** React, Next.js, Node.js, PostgreSQL  
-**Status:** Production
+Currently **Senior Software Engineer & Tech Lead** at **Skyware IT Solutions**, leading multiple concurrent products: a Smart PMS serving **100+ properties in Germany**, a Voice AI platform in live production, and an AI-powered assistant automating complex business workflows.
 
-- Enterprise application at [usemaktab.com](https://usemaktab.com) processing 100M PKR annually for 1,000+ students
-- Multi-tenant system with RBAC reducing manual tasks by 80%
+Whether working on microservices, multi-tenant architecture, or hands-on implementation, I bridge the gap between system design and execution — and take full ownership from concept to production.
 
 ---
 
-## Technical Skills
+## 🚀 Products Built & Impact
 
-**Languages:** JavaScript, TypeScript, Python, SQL
-
-**Frontend:** React, React Native, Next.js, TanStack Query, Apollo Client, Tailwind
-
-**Backend:** Node.js, Express, GraphQL, REST APIs, Kong API Gateway, Microservices
-
-**Databases:** PostgreSQL, MongoDB, MySQL, Redis
-
-**DevOps:** Docker, Git, Nginx, AWS (learning)
-
-**AI/ML:** RAG, Tool Calling
-
-**Architecture:** Microservices, System Design, Multi-Tenant Systems
-
-**Leadership:** Team Management, Mentoring, Agile/Scrum, Product Management
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏨 Smart PMS</h3>
+      <p>Multi-tenant property management SaaS serving <b>100+ properties in Germany</b>. Handles bookings, billing, and full operations end-to-end.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-000?style=flat&logo=nextdotjs"/>
+        <img src="https://img.shields.io/badge/Zustand-443E38?style=flat"/>
+        <img src="https://img.shields.io/badge/Mantine UI-339AF0?style=flat"/>
+        <img src="https://img.shields.io/badge/TanStack Query-FF4154?style=flat"/>
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white"/>
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white"/>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎙️ Voice AI Platform</h3>
+      <p>Production voice solution with automated voice interactions for properties and businesses. Built <b>independently end-to-end</b>, now live.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-000?style=flat&logo=nextdotjs"/>
+        <img src="https://img.shields.io/badge/Zustand-443E38?style=flat"/>
+        <img src="https://img.shields.io/badge/Mantine UI-339AF0?style=flat"/>
+        <img src="https://img.shields.io/badge/TanStack Query-FF4154?style=flat"/>
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white"/>
+        <img src="https://img.shields.io/badge/LLM APIs-FF6B35?style=flat"/>
+        <img src="https://img.shields.io/badge/Voice AI-6A0DAD?style=flat"/>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 AI Agent Assistant</h3>
+      <p>Intelligent assistant automating complex organizational workflows using advanced AI capabilities and context-aware responses.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-000?style=flat&logo=nextdotjs"/>
+        <img src="https://img.shields.io/badge/Zustand-443E38?style=flat"/>
+        <img src="https://img.shields.io/badge/Mantine UI-339AF0?style=flat"/>
+        <img src="https://img.shields.io/badge/TanStack Query-FF4154?style=flat"/>
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white"/>
+        <img src="https://img.shields.io/badge/LLM APIs-FF6B35?style=flat"/>
+        <img src="https://img.shields.io/badge/Qdrant DB-DC244C?style=flat"/>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏫 Maktab</h3>
+      <p>School management platform serving <b>10+ schools</b>, processing <b>100M PKR annually</b> in admissions, fees, and attendance.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-000?style=flat&logo=nextdotjs"/>
+        <img src="https://img.shields.io/badge/Zustand-443E38?style=flat"/>
+        <img src="https://img.shields.io/badge/Mantine UI-339AF0?style=flat"/>
+        <img src="https://img.shields.io/badge/TanStack Query-FF4154?style=flat"/>
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white"/>
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white"/>
+      </p>
+      <p><a href="https://usemaktab.com">🔗 usemaktab.com</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🍔 Food Delivery Ecosystem</h3>
+      <p>Backend development and GraphQL integration for a complete 6-app multivendor platform. Real-time order tracking, payment flows, and multi-vendor management.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white"/>
+        <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat&logo=graphql&logoColor=white"/>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white"/>
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white"/>
+      </p>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
+</table>
 
 ---
 
-## Education
+## 🛠️ Tech Stack
 
-**Bachelor of Science in Computer Science**  
-University of Engineering and Technology, Peshawar  
-*Expected 2026* • GPA: 2.5/4.0
+<div align="center">
+
+| Layer | Tools |
+|---|---|
+| **Frontend** | Next.js · React.js · React Native · Zustand · Redux · TanStack Query · Apollo Client · Mantine UI |
+| **Backend** | Node.js · Express · GraphQL · REST APIs · WebSocket · Microservices |
+| **Languages** | JavaScript · TypeScript |
+| **Databases** | PostgreSQL · MongoDB · MySQL · Redis · Qdrant |
+| **AI & Integrations** | LLM APIs · Voice AI · RAG · Qdrant DB · Function Calling |
+| **DevOps & Cloud** | Docker · GitHub Actions · CI/CD · Azure |
+
+</div>
 
 ---
 
-## Additional Information
+## 📊 GitHub Stats
 
-**Availability:** Available in 15 days  
-**Work Setup:** Remote / Hybrid / On-site  
-**Languages:** English, Urdu, Pashto (Native Fluency)
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Imam-Faheem&show_icons=true&hide_border=true&title_color=003366&icon_color=003366&text_color=333333&bg_color=ffffff&cache_seconds=1800" height="155"/>
+  &nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Imam-Faheem&layout=compact&hide_border=true&title_color=003366&text_color=333333&bg_color=ffffff&cache_seconds=1800" height="155"/>
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=Imam-Faheem&hide_border=true&ring=003366&fire=003366&currStreakLabel=003366" height="155"/>
+</div>
+
+---
+
+<div align="center">
+
+*Open to conversations about AI products, SaaS architecture, and engineering leadership.*
+
+📧 imamfaheem768@gmail.com
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=003366&height=80&section=footer" width="100%"/>
+
+</div>
