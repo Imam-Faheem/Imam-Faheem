@@ -173,21 +173,85 @@ Currently **Client-Facing Software Engineer** at **CCRIPT AGENCY**, on site in I
 
 ## Experience
 
-**Client-Facing Software Engineer** at CCRIPT AGENCY *(Jul 2026 to Present)*
-I sit with clients as the engineer they talk to, turn a brief into a plan, and stay accountable through delivery.
-
-**Software Engineer and Tech Lead** at Skyware IT Solutions *(Oct 2025 to Jun 2026)*
-Led five engineers across four products for Crito in Germany: Smart PMS, Voice AI, iKiosk, and IoT. Responsible for architecture, delivery, and the technical conversations with the people who needed the work.
-
-**Lead Software Engineer** at Algorithm *(Sep 2024 to Oct 2025)*
-Led engineering on Maktab and Medpost. Worked with the CTO on product architecture and owned the technical roadmap. Mentored three engineers.
-
-**Software Engineer II** at Algorithm *(Nov 2023 to Sep 2024)*
-Designed and built Maktab from scratch. Owned the architecture, multi-tenant setup, and core modules from the first schema through to production.
-
-**Freelance Software Engineer** *(Feb 2022 to Nov 2023)*
-Worked directly with clients. Scoped the work, designed the system, built it, and handed it over. No team. Direct accountability on every project.
-
+<table>
+  <tr>
+    <td width="28%" valign="top">
+      <p><strong>Jul 2026 to Present</strong></p>
+      <p>Islamabad · On site</p>
+    </td>
+    <td valign="top">
+      <h3>Client-Facing Software Engineer · <a href="https://ccript.com/">CCRIPT AGENCY</a></h3>
+      <p>I sit with clients as the engineer they talk to. I turn a brief into a plan they can follow, write and review the software, and stay in the conversation until the work is in their hands.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Client_delivery-003366?style=flat"/>
+        <img src="https://img.shields.io/badge/Scoping-003366?style=flat"/>
+        <img src="https://img.shields.io/badge/Full_stack-003366?style=flat"/>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="28%" valign="top">
+      <p><strong>Oct 2025 to Jun 2026</strong></p>
+      <p>Led a team of five</p>
+    </td>
+    <td valign="top">
+      <h3>Software Engineer and Tech Lead · <a href="https://skywareit.com/">Skyware IT Solutions</a></h3>
+      <p>The work I am most proud of. We automated hospitality for Crito, a company in Germany. I owned architecture, delivery, and the technical conversations with the people who needed it. I built Crito Voice AI myself, end to end.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Crito_Smart_PMS-003366?style=flat"/>
+        <img src="https://img.shields.io/badge/Crito_Voice_AI-003366?style=flat"/>
+        <img src="https://img.shields.io/badge/Crito_iKiosk-003366?style=flat"/>
+        <img src="https://img.shields.io/badge/IoT-003366?style=flat"/>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="28%" valign="top">
+      <p><strong>Sep 2024 to Oct 2025</strong></p>
+      <p>Led three engineers</p>
+    </td>
+    <td valign="top">
+      <h3>Lead Software Engineer · <a href="https://algorithm.bz/">Algorithm</a></h3>
+      <p>Worked with the CTO on architecture and the roadmap. Owned sprint delivery on Maktab and Medpost, and contributed to Donna and Exam Square. Mentored the engineers on the team.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Maktab-003366?style=flat"/>
+        <img src="https://img.shields.io/badge/Medpost-003366?style=flat"/>
+        <img src="https://img.shields.io/badge/Donna-003366?style=flat"/>
+        <img src="https://img.shields.io/badge/Exam_Square-003366?style=flat"/>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="28%" valign="top">
+      <p><strong>Nov 2023 to Sep 2024</strong></p>
+      <p>Built from scratch</p>
+    </td>
+    <td valign="top">
+      <h3>Software Engineer II · <a href="https://algorithm.bz/">Algorithm</a></h3>
+      <p>Designed and built Maktab from the first schema to production. Multi-tenant school platform: admissions, attendance, fees, and reporting, with each school isolated from the others.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Maktab-003366?style=flat"/>
+        <img src="https://img.shields.io/badge/Multi--tenant-003366?style=flat"/>
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white"/>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="28%" valign="top">
+      <p><strong>Feb 2022 to Nov 2023</strong></p>
+      <p>Solo, client-facing</p>
+    </td>
+    <td valign="top">
+      <h3>Freelance Software Engineer</h3>
+      <p>Scoped, designed, built, and handed over the work myself. Job portal with assessments, a multi-tenant restaurant platform for a Saudi client, and a multi-vendor marketplace.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Career_Connect-003366?style=flat"/>
+        <img src="https://img.shields.io/badge/Restaurant_platform-003366?style=flat"/>
+        <img src="https://img.shields.io/badge/Marketplace-003366?style=flat"/>
+      </p>
+    </td>
+  </tr>
+</table>
 <br/>
 
 <div align="center">
